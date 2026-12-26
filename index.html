@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="CyberShield cybersecurity awareness and phishing red-flag learning toolkit.">
+  <title>CyberShield | Threat Awareness Toolkit</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#">⌁ Cyber<span>Shield</span></a>
+  <nav><a href="#threats">Threat library</a><a href="#checker">Message checker</a><a href="#quiz">Knowledge quiz</a></nav>
+  <span class="tag">WEEK 01 PROJECT</span>
+</header>
+<main>
+<section class="hero">
+  <div><p class="eyebrow">● CYBER AWARENESS TOOLKIT</p><h1>Think before<br><span>you click.</span></h1>
+    <p class="hero-text">Learn how common cyber threats work, practise spotting suspicious messages, and build safer digital habits.</p>
+    <div class="actions"><a class="btn primary" href="#checker">Check a message ↗</a><a class="btn" href="#threats">Explore threats</a></div>
+    <small>Educational tool · Runs in your browser · No message is uploaded</small>
+  </div>
+  <aside class="hero-card"><div class="shield">✓</div><p class="eyebrow">SECURITY SNAPSHOT</p><h2>Awareness is your first defence.</h2><p>Pause · Verify · Protect · Report</p><div class="stats"><b>05<small>Threat topics</small></b><b>06<small>Safety habits</small></b><b>05<small>Quiz questions</small></b></div></aside>
+</section>
+<section class="section" id="threats"><div class="heading"><div><p class="eyebrow">01 / KNOW THE RISKS</p><h2>Common cyber threats</h2></div><p>Understand the threat before it becomes an incident.</p></div>
+<div class="threat-grid">
+<article><i>✉</i><h3>Phishing</h3><p>Fake emails, SMS messages, calls or websites that trick people into sharing information or clicking harmful links.</p></article>
+<article><i>⌘</i><h3>Malware</h3><p>Software designed to damage devices, spy on activity, disrupt operations or steal information.</p></article>
+<article><i>▣</i><h3>Ransomware</h3><p>A type of malware that can lock or encrypt files and demand payment to restore access.</p></article>
+<article><i>⌑</i><h3>Password attacks</h3><p>Attempts to guess passwords or reuse credentials exposed in other data breaches.</p></article>
+<article><i>♟</i><h3>Social engineering</h3><p>Manipulation using urgency, fear, trust or authority to make someone take an unsafe action.</p></article>
+</div></section>
+<section class="section checker" id="checker"><div class="heading"><div><p class="eyebrow">02 / PRACTISE SAFELY</p><h2>Suspicious message checker</h2></div><p>Paste message text to look for common warning signs.</p></div>
+<div class="checker-grid"><div class="panel"><label for="messageInput">MESSAGE TEXT</label><textarea id="messageInput" placeholder="Example: Your account will be blocked today. Verify your details immediately at http://example.invalid ..."></textarea><div class="input-foot"><span id="charCount">0 characters</span><button id="sampleBtn" class="link-button">Try sample message ↗</button></div><button id="analyzeBtn" class="btn primary full">Analyse warning signs →</button><p class="note">🔒 Analysis happens locally. Do not paste passwords, OTPs, private messages or personal data.</p></div><div class="panel result" id="resultPanel" aria-live="polite"><h3>Ready to review</h3><p>Your analysis will appear here. This is a learning aid, not a security scanner.</p></div></div></section>
+<section class="section"><div class="heading"><div><p class="eyebrow">03 / STAY PROTECTED</p><h2>Six safer digital habits</h2></div></div><div class="habits">
+<div><b>01</b><span><strong>Verify the sender</strong><small>Check the full address or number, not only the display name.</small></span></div>
+<div><b>02</b><span><strong>Pause before clicking</strong><small>Visit official websites yourself instead of using unexpected links.</small></span></div>
+<div><b>03</b><span><strong>Use unique passwords</strong><small>Use a password manager to create and store different passwords.</small></span></div>
+<div><b>04</b><span><strong>Enable MFA</strong><small>Add a second verification step wherever available.</small></span></div>
+<div><b>05</b><span><strong>Keep devices updated</strong><small>Install operating-system, browser and app security updates.</small></span></div>
+<div><b>06</b><span><strong>Report suspicious activity</strong><small>Use the organisation's official reporting channel.</small></span></div>
+</div></section>
+<section class="section quiz" id="quiz"><div class="heading"><div><p class="eyebrow">04 / TEST YOUR KNOWLEDGE</p><h2>Quick awareness quiz</h2></div><p>Five questions. See what you have learned.</p></div><div class="panel quiz-box"><div class="quiz-progress"><span id="quizProgress">QUESTION 1 OF 5</span><div><i id="progressBar"></i></div></div><h3 id="questionText"></h3><div id="answerOptions" class="options"></div><div class="quiz-bottom"><span id="quizFeedback">Choose the safest response.</span><button id="nextQuestion" class="btn primary" disabled>Next question →</button></div></div></section>
+</main>
+<footer><b>⌁ Cyber<span>Shield</span></b><p>Cybersecurity awareness project · Week 1 · Educational use only</p><small>The checker uses simple text patterns. It cannot confirm whether a message, URL, sender or website is safe or malicious.</small></footer>
+<script src="app.js"></script>
+</body></html>
